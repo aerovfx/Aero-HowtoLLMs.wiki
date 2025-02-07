@@ -1,5 +1,5 @@
 ### **Summary: Train Your Own R1 Reasoning Model with Unsloth**  
-
+https://colab.research.google.com/drive/1PzqUosI_vvOacFdJIqEfD33mh60hl0Ul#scrollTo=59DIs5BMcvjN
 **Introduction**  
 Unsloth introduces **reasoning capabilities** using **Group Relative Policy Optimization (GRPO)**, inspired by DeepSeek’s R1-Zero model. This enables models to autonomously extend their thinking time without human feedback.  
 
